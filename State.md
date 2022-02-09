@@ -6,7 +6,7 @@ It consists of 4 sub-detectors: card, screen, unit and number.
 
 # Card detector
 
-To work out what cards we can play, we use the [card detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/card_detector.py).
+To work out what cards we can play, we use the [card_detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/card_detector.py).
 
 Before the game starts, an image of each card in the deck is hashed.
 
@@ -14,7 +14,7 @@ Then when the detector is run, we hash the screen at each card position and comp
 
 # Screen detector
 
-To automate moving from between end of game screen, the lobby and the game, we use the [screen detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/screen_detector.py).
+To automate moving from between end of game screen, the lobby and the game, we use the [screen_detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/screen_detector.py).
 
 Again, we do this by comparing hashes of various parts of the screen.
 
@@ -26,7 +26,7 @@ Otherwise, we assume we're in game.
 
 # Unit detector
 
-To work out what units are in the battlefield, we use the [unit detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/unit_detector.py).
+To work out what units are in the battlefield, we use the [unit_detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/unit_detector.py).
 
 It uses YOLOv5 (an object detector), trained on many labelled screenshots. The ONNX runtime is used to perform fast inference.
 
@@ -41,7 +41,7 @@ Even with so few examples, YOLOv5 performs well achieving mAP_0.5 of 0.9182 and 
 
 # Number detector
 
-To work out what numbers are on the battlefield, we use the ![number_detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/number_detector.py).
+To work out what the numbers are, we use the [number_detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/src/state/number_detector.py).
 
 Again, it uses YOLOv5 and is trained on various fixed crops of the screen (4 for the princess towers, 2 for the king HPs and 4 for the king levels).
 
