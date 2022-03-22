@@ -54,8 +54,6 @@ Every few seconds your bot needs to do the following:
 
 ```python
 def run(self):
-    # Reset the emulator the right position
-    self.screen.reset()
     while True:
         # Set the state of the game
         self.set_state()
