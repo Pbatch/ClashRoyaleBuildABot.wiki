@@ -33,7 +33,7 @@ If there is no output, it is probably because the ADB server is already running.
 
 ![adb](images/adb.png)
 
-* In Display >> Display resolution, set the orientation to "Portrait" and the resolution to "720x1280".
+* In Settings >> Display >> Display resolution, set the orientation to "Portrait" and the resolution to "720x1280".
 
 ![resolution](images/resolution.png)
 
