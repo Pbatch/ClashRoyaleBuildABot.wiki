@@ -20,7 +20,7 @@ Again, we do this by comparing hashes of various parts of the screen.
 
 If we're in the lobby, the chest icon is at fixed position. ![lobby](images/lobby.png)
 
-If we're at the end of the game, the OK button is at a fixed position. ![end_of_game](/images/end_of_game.png)
+If we're at the end of the game, the OK button is at a fixed position. ![end_of_game](images/end_of_game.png)
 
 Otherwise, we assume we're in game.
 
@@ -30,12 +30,12 @@ To work out what units are in the battlefield, we use the [unit_detector](https:
 
 It uses YOLOv5 (an object detector), trained on many labelled screenshots. The ONNX runtime is used to perform fast inference.
 
-![unit_health_check](/images/unit_health_check.png)
+![unit_health_check](images/unit_health_check.png)
 
 Here you can see the statistics about what has been labelled. If you are interested in a certain deck where your cards have not been labelled,
 post your deck in the Issues section and I'll see what I can do.
 
-![unit_val_loss](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/images/unit_val_loss.png)
+![unit_val_loss](images/unit_val_loss.png)
 
 Even with so few examples, YOLOv5 performs well achieving mAP_0.5 of 0.9182 and mAP_0.5:0.95 of 0.6667. 
 
@@ -47,8 +47,8 @@ Again, it uses YOLOv5 and is trained on various fixed crops of the screen (4 for
 
 We make all the crops the same size, so that ONNX can perform batched inference.
 
-![number_health_check](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/images/number_health_check.png)
+![number_health_check](images/number_health_check.png)
 
-![number_val_loss](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/images/number_val_loss.png)
+![number_val_loss](images/number_val_loss.png)
 
 
