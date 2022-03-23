@@ -28,10 +28,14 @@ If `adb` cannot be found, it is because the `adb.exe` executable is not on your 
 If there is no output, it is probably because the ADB server is already running.
 
 6.) Start the BlueStacks emulator, and change the following:
+    
 * In Settings >>> Advanced >> Android debug bridge, turn "Connect to Android at 127.0.0.1:5555" on.
 ![adb](images/adb.png)
+
 * In Display >> Display resolution, set the orientation to "Portrait" and the resolution to "720x1280".
+
 ![resolution](images/resolution.png)
+
 7.) Install the Clash Royale app, and try running `main.py` in the Clash Royale lobby. 
 That should start a game, and run a basic bot called `PeteBot`.
 
