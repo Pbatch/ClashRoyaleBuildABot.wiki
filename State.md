@@ -30,7 +30,7 @@ To work out what units are in the battlefield, we use the [unit_detector](https:
 
 It uses YOLOv5 (an object detector), trained on many labelled screenshots. The ONNX runtime is used to perform fast inference.
 
-![unit_health_check](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/images/unit_health_check.png)
+![unit_health_check](/images/unit_health_check.png)
 
 Here you can see the statistics about what has been labelled. If you are interested in a certain deck where your cards have not been labelled,
 post your deck in the Issues section and I'll see what I can do.
