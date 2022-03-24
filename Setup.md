@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 5.) Start ADB.
 ```bash
-adb start server
+adb start-server
 ```
 
 This should return print the following to the shell:
