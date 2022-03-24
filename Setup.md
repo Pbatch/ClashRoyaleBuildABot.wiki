@@ -29,7 +29,7 @@ If there is no output, it is probably because the ADB server is already running.
 
 6.) Start the BlueStacks emulator, and change the following:
     
-* In Settings >>> Advanced >> Android debug bridge, turn "Connect to Android at 127.0.0.1:5555" on.
+* In Settings >> Advanced >> Android debug bridge, turn "Connect to Android at 127.0.0.1:5555" on.
 
 ![adb](images/adb.png)
 
