@@ -1,4 +1,4 @@
-1.) Install Python 3.7 or higher (https://www.python.org/downloads/).
+1.) Install Python 3.6 - 3.9 (https://www.python.org/downloads/). Anything else does not support the ONNX runtime.
 
 2.) Download the BlueStacks emulator (https://www.bluestacks.com/download.html).
 This will act as the 'phone' where you will play the game.
