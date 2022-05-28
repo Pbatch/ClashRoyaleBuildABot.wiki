@@ -18,7 +18,7 @@ pip install -r requirements.txt
 adb start-server
 ```
 
-This should return print the following to the shell:
+This should print the following to the shell:
 ```bash
 * daemon not running; starting now at tcp:5037
 * daemon started successfully
