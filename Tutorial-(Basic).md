@@ -1,6 +1,6 @@
 In this tutorial we will be designing a bot that plays actions randomly.
 
-1.) Create a subclass of Bot (`src/bot/bot.py`).
+1.) Create a subclass of `Bot` (`src/bot/bot.py`).
 
 ```python
 class RandomBot(Bot):
@@ -15,13 +15,13 @@ You don't have to inherit from Bot, but it is useful to do so as it has the foll
     
 * `play_action(action)` - Play the given action.
 
-By using Bot you need to provide the following arguments:
+By using `Bot` you need to provide the following arguments:
 
 * `card_names` - The names of the cards in your deck.
 
 * `action_class` - The base class that each action with belong to.
 
-By default, `action_class` is Action (`src/bot/action.py`)
+By default, `action_class` is `Action` (`src/bot/action.py`)
 
 ```python
 class Action:
