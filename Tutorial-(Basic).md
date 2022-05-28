@@ -1,6 +1,6 @@
 In this tutorial we will be designing a bot that plays actions randomly.
 
-1) Create a subclass of Bot (`src/bot/bot.py`).
+1.) Create a subclass of Bot (`src/bot/bot.py`).
 
 ```python
 class RandomBot(Bot):
@@ -40,7 +40,7 @@ class Action:
 
 It's a simple class that stores various details about an action and has a string representation.
 
-2) Define a run method for your bot.
+2.) Define a run method for your bot.
 
 Every few seconds your bot needs to do the following:
 
