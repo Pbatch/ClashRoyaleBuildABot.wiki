@@ -1,6 +1,6 @@
 Welcome to the ClashRoyaleBuildABot wiki!
 
-## Index
+## Starting out
 
 * [Setup](https://github.com/Pbatch/ClashRoyaleBuildABot/wiki/Setup) your environment and the emulator.
 
@@ -8,5 +8,6 @@ Welcome to the ClashRoyaleBuildABot wiki!
 
 * [Learn](https://github.com/Pbatch/ClashRoyaleBuildABot/wiki/State) how the state is generated.
 
+## Delving deeper
 
-
+* [Master](https://github.com/Pbatch/ClashRoyaleBuildABot/wiki/Tutorial-(Advanced)) the art of building more sophisticated bots.
