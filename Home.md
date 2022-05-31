@@ -14,4 +14,4 @@ Welcome to the ClashRoyaleBuildABot wiki!
 
 ## Community Creations
 
-* [HogCycle](https://github.com/Pbatch/ClashRoyaleBuildABotwiki/HogCycle) by OwenKruse
+* [HogCycle](https://github.com/Pbatch/ClashRoyaleBuildABot/wiki/HogCycle) by OwenKruse
