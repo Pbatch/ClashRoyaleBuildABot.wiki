@@ -11,3 +11,7 @@ Welcome to the ClashRoyaleBuildABot wiki!
 ## Delving deeper
 
 * [Master](https://github.com/Pbatch/ClashRoyaleBuildABot/wiki/Tutorial-(Advanced)) the art of building more sophisticated bots.
+
+## Community Creations
+
+* [HogCycle](https://github.com/Pbatch/ClashRoyaleBuildABotwiki/HogCycle) by OwenKruse
