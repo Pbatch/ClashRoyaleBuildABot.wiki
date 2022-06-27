@@ -11,12 +11,12 @@ Our plan is as follows:
     * Play the action with the highest score
 
 To do this we need to create 2 files:
-* A subclass of `Bot` (`src/bot/standard/standard_bot.py`)
-* A subclass of `Action` (`src/bot/standard/standard_action.py`)
+* A subclass of `Bot` (`clashroyalebuildabot/bot/standard/standard_bot.py`)
+* A subclass of `Action` (`clashroyalebuildabot/bot/standard/standard_action.py`)
 
 ## Instructions
 
-1.) Create subclasses of `Bot` (`src/bot/bot.py`) and `Action` (`src/bot/action.py`).
+1.) Create subclasses of `Bot` (`clashroyalebuildabot/bot/bot.py`) and `Action` (`clashroyalebuildabot/bot/action.py`).
 ```python
 class StandardBot(Bot):
     pass
@@ -52,7 +52,7 @@ We use the tile map to work out that `3` and `14` are the x-coordinates of the b
 
 ![tile-map](https://user-images.githubusercontent.com/37177749/170822401-076fc4ec-93f0-441b-ac7b-3d7b875f683f.png)
 
-See `src/bot/standard/standard_action.py` for how I choose to score actions for each unit.
+See `clashroyalebuildabot/bot/standard/standard_action.py` for how I choose to score actions for each unit.
 
 3.) In the `StandardAction` class, apply the score function to each action.
 ```python
@@ -86,13 +86,13 @@ def run(self):
             self.play_action(action)
 ```
 
-This is almost identical to `RandomBot` (`src/bot/random/random_bot.py`),
+This is almost identical to `RandomBot` (`clashroyalebuildabot/bot/random/random_bot.py`),
 except that `RandomBot` uses `action = random.choice(actions)`
 
 5.) Load the emulator, start a game, and watch your bot play!
 
 ```python
-from src.bot.standard.standard_bot import StandardBot
+from clashroyalebuildabot.bot.standard.standard_bot import StandardBot
 
 card_names = ['minions', 'archers', 'arrows', 'giant',
               'minipekka', 'fireball', 'knight', 'musketeer']
