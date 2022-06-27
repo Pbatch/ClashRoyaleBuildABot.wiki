@@ -1,6 +1,6 @@
 In this tutorial we will be designing a bot that plays actions randomly.
 
-1.) Create a subclass of `Bot` (`src/bot/bot.py`).
+1.) Create a subclass of `Bot` (`clashroyalebuildabot/bot/bot.py`).
 
 ```python
 class RandomBot(Bot):
@@ -21,7 +21,7 @@ By using `Bot` you need to provide the following arguments:
 
 * `action_class` - The base class that each action with belong to.
 
-By default, `action_class` is `Action` (`src/bot/action.py`)
+By default, `action_class` is `Action` (`clashroyalebuildabot/bot/action.py`)
 
 ```python
 class Action:
@@ -70,7 +70,7 @@ def run(self):
 3.) Load the emulator, start a game, and watch your bot play!
 
 ```python
-from src.bot.random.random_bot import RandomBot
+from clashroyalebuildabot.bot.random.random_bot import RandomBot
 
 card_names = ['minions', 'archers', 'arrows', 'giant',
               'minipekka', 'fireball', 'knight', 'musketeer']
