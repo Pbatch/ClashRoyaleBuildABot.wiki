@@ -35,7 +35,7 @@ It uses YOLOv5 (an object detector), trained on many labelled screenshots. The O
 Here you can see the statistics about what has been labelled. If you are interested in a certain deck where your cards have not been labelled,
 post your deck in the Issues section and I'll see what I can do.
 
-![unit_val_loss](https://user-images.githubusercontent.com/37177749/177222754-31a2fc59-c074-467e-b530-0591465825d0.png)
+![unit_val_loss](https://user-images.githubusercontent.com/37177749/177222831-ef76274b-8d77-4e94-bcbd-8ceb685eec8d.png)
 
 Even with so few examples, YOLOv5 performs well achieving mAP_0.5 of 0.9950 and mAP_0.5:0.95 of 0.8584. 
 
