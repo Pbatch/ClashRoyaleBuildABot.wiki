@@ -25,10 +25,10 @@ This should print the following to the shell:
 If `adb` cannot be found, it is because the `adb.exe` executable is not on your path.
 If there is no output, it is probably because the ADB server is already running.
 
-Some people have had trouble with this step, but fixed it with killing and then restarting ADB.
+Some people have had trouble with this step, but fixed it by killing and then restarting ADB.
 ```bash
-adb start-server
 adb kill-server
+adb start-server
 ```
 
 6.) Start the BlueStacks emulator, and change the following:
