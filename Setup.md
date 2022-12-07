@@ -33,7 +33,7 @@ adb start-server
 
 6.) Start the BlueStacks emulator, and change the following:
     
-* In Settings >> Advanced >> Android debug bridge, turn "Connect to Android at 127.0.0.1:5555" on.
+* In Settings >> Advanced >> Android debug bridge, turn "Connect to Android at 127.0.0.1:<PORT>" on.
 
 ![adb](images/adb.png)
 
@@ -41,7 +41,12 @@ adb start-server
 
 ![resolution](images/resolution.png)
 
-7.) Install the Clash Royale app, and try running `example/main.py` in the Clash Royale lobby. 
+7.) Connect ADB to the Bluestacks emulator:
+```bash
+adb connect 127.0.0.1:<PORT>
+```
+
+8.) Install the Clash Royale app, and try running `example/main.py` in the Clash Royale lobby. 
 That should start a game, and run a basic bot. If the bot is not starting the game, click the play button to get it going.
 
 The setup is a bit tricky, so if you have any questions post them in the Issues tab and I will try my best to help you :)
