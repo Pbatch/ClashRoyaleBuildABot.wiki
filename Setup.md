@@ -46,6 +46,16 @@ adb start-server
 adb connect 127.0.0.1:<PORT>
 ```
 
+If successful you should get this message:
+```bash
+connected to 127.0.0.1:<PORT>
+```
+
+To check that the connection is working try taking a screenshot:
+```bash
+python clashroyalebuildabot/screen.py
+```
+
 8.) Install the Clash Royale app, and try running `example/main.py` in the Clash Royale lobby. 
 That should start a game, and run a basic bot. If the bot is not starting the game, click the play button to get it going.
 
