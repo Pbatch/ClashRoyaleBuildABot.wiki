@@ -19,7 +19,7 @@ By using `Bot` you need to provide the following arguments:
 
 * `card_names` - The names of the cards in your deck.
 
-* `action_class` - The base class that each action with belong to.
+* `action_class` - The base class that each action will belong to.
 
 By default, `action_class` is `Action` (`clashroyalebuildabot/bot/action.py`)
 
