@@ -6,9 +6,11 @@ This will act as the 'phone' where you will play the game.
 3.) Install Android Debug Bridge (ADB), and add the path to the ADB executable path to your PATH environment variable.
 The ADB enables us to communicate with the emulator.
 
-4.) Install the library with pip.
+4.) Clone the repository + Install the requirements
 ```bash
-pip install ClashRoyaleBuildABot
+git clone https://github.com/Pbatch/ClashRoyaleBuildABot.git
+cd ClashRoyaleBuildABot
+pip install -r requirements.txt
 ```
 
 5.) Start ADB.
