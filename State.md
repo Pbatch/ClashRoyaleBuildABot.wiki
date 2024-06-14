@@ -18,9 +18,9 @@ To automate moving from between end of game screen, the lobby and the game, we u
 
 Again, we do this by comparing hashes of various parts of the screen.
 
-If we're in the lobby, the chest icon is at fixed position. ![lobby](images/lobby.png)
+If we're in the lobby, the chest icon is at fixed position. ![lobby](images/lobby.jpg)
 
-If we're at the end of the game, the OK button is at a fixed position. ![end_of_game](images/end_of_game.png)
+If we're at the end of the game, the OK button is at a fixed position. ![end_of_game](images/end_of_game.jpg)
 
 Otherwise, we assume we're in game.
 
