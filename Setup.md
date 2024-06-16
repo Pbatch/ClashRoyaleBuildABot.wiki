@@ -48,7 +48,7 @@ adb start-server
 
 * Open the Start Menu and search for "Environment Variables."
 * Click on "Edit the system environment variables" > "Environment Variables."
-* Under "System variables," find "PATH" Add the folder path to ClashRoyaleBuildABot-main; separate from existing paths with a semicolon (;).
+* Under "System variables," find "PATH" Add the folder path to clashroyalebuildabot; separate from existing paths with a semicolon (;).
 
 Close all open terminal or command prompt to apply the changes.
 
