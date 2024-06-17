@@ -11,7 +11,7 @@ The ADB enables us to communicate with the emulator.
 ```bash
 git clone https://github.com/Pbatch/ClashRoyaleBuildABot.git
 cd ClashRoyaleBuildABot
-pip install -r requirements.txt
+pip install .
 ```
 
 5.) **Start ADB.**
@@ -67,7 +67,7 @@ To check that the connection is working try taking a screenshot:
 python clashroyalebuildabot/screen.py
 ```
 
-9.) **Install the Clash Royale app, and try running `example/main.py` in the Clash Royale lobby**
+9.) **Install the Clash Royale app, and try running `main.py` in the Clash Royale lobby**
 That should start a game, and run a basic bot. If the bot is not starting the game, click the play button to get it going.
 
 The setup is a bit tricky, so if you have any questions post them in the Issues tab and I will try my best to help you :)
