@@ -1,4 +1,4 @@
-1.) **Install Python 3.6 - 3.11.4 (https://www.python.org/downloads/).**
+1.) **Install Python 3.10 - 3.11 (https://www.python.org/downloads/).**
 
 2.) **Download the BlueStacks emulator (https://www.bluestacks.com/download.html)**
 This will act as the 'phone' where you will play the game.
