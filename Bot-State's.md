@@ -30,7 +30,7 @@ To work out what units are in the battlefield, we use the [unit_detector](https:
 
 It uses YOLOv8 (an object detector), trained on many labelled screenshots. The ONNX runtime is used to perform fast inference.
 
-![image](https://github.com/Pbatch/ClashRoyaleBuildABot/assets/37177749/69f20ebb-27b4-4e7b-ba92-50e7b2773522)
+![image](https://github.com/Pbatch/ClashRoyaleBuildABot/assets/37177749/0887a413-880d-4381-a577-e757a8d87443)
 
 Here you can see the confusion matrix of the performance. If you are interested in a certain deck where your cards have not been labelled,
 post your deck in the Issues section and I'll see what I can do.
