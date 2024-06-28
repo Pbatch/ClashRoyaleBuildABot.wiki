@@ -46,6 +46,7 @@
 - For development purposes, install additional development dependencies:
   ```bash
   pip install .[dev]
+  pre-commit install
   ```
 
 ### Testing the Bot
