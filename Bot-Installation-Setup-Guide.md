@@ -53,17 +53,6 @@
 Now, let’s verify that the bot operates correctly:
 
 - Ensure you're in the Clash Royale lobby.
-- Run the screenshot script to check bot activity:
-  ```bash
-  python clashroyalebuildabot/screen.py
-  ```
-- You should see output similar to this:
-  ```
-  2024-06-18 07:40:02.205 | INFO     | clashroyalebuildabot.data.constants:<module>:43 - Screen: lobby, Click coordinates: (220, 830)
-  2024-06-18 07:40:02.205 | INFO     | clashroyalebuildabot.data.constants:<module>:43 - Screen: end_of_game, Click coordinates: (360, 1125)
-  ```
-
-#### Running the Standard Bot
 - Start the bot using:
   ```bash
   python main.py
