@@ -1,5 +1,3 @@
-## Introduction
-
 Hello and welcome to the bot development tutorial.
 
 Each step the `Bot` (`clashroyalebuildabot/bot/bot.py`) does the following:
