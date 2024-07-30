@@ -49,6 +49,8 @@ We make all the crops the same size, so that ONNX can perform batched inference.
 
 # Side detector
 
-To work out if the unit is an ally or an enemy, we use a small CNN that runs on 16x16 images. We assume that the unit is an enemy if the unit is not in our deck.
+To work out if the unit is an ally or an enemy, we use the [side_detector](https://github.com/Pbatch/ClashRoyaleBuildABot/blob/main/clashroyalebuildabot/detectors/side_detector.py). 
+
+It isa small CNN that runs on 16x16 images. We assume that the unit is an enemy if the unit is not in our deck.
 
 
