@@ -11,6 +11,5 @@ Discover comprehensive guides and tutorials to optimize your bot-building experi
 ## In-Depth Learning
 
 - **[Bot Development Tutorial (Basic)](https://github.com/Pbatch/ClashRoyaleBuildABot/wiki/Bot-Development-Tutorial-(Basic))**: Enhance your skills with our basic bot development guide.
-- **[Bot Development Tutorial (Advanced)](https://github.com/Pbatch/ClashRoyaleBuildABot/wiki/Bot-Development-Tutorial-(Advanced))**: Advance further into bot programming with complex techniques and tips.
 
 ---
