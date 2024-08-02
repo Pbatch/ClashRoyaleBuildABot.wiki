@@ -41,11 +41,11 @@
 #### Step 6: Install Dependencies
 - Install the necessary project dependencies:
   ```bash
-  pip install .
+  pip install .[cpu]
   ```
-- For development purposes, install additional development dependencies:
+If you are confident that your GPU will work with ONNX, then you can use `.[gpu]` instead of `.[cpu]`.
+- For development purposes, install the pre-commit hooks:
   ```bash
-  pip install .[dev]
   pre-commit install
   ```
 
