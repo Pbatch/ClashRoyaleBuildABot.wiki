@@ -32,6 +32,10 @@ BlueStacks is among the most widely used Android emulators and aligns well with 
 - **Enable ADB:** Go to `Settings > Advanced > Android Debug Bridge (ADB)`.
 - **Ad Management:** To prevent gameplay disruption, turn off ads in `Settings > Preferences > Allow BlueStacks to show Ads during gameplay`.
 
+**Download BlueStacks:**
+
+To download the version of BlueStacks optimized for this bot, [**click here**](https://cloud.bluestacks.com/api/getdownloadnow?platform=win&win_version=11&mac_version=&client_uuid=dd3c7468-388a-46c3-9951-0d2b848a89db&app_pkg=nxt_pie64).
+
 **Next Steps with Clash Royale:**
 
 1. **Install Clash Royale:** Download and install Clash Royale from the Google Play Store within BlueStacks.
