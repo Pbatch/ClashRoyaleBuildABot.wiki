@@ -14,6 +14,10 @@
   git clone https://github.com/Pbatch/ClashRoyaleBuildABot.git
   ```
 
+> [!NOTE]  
+> Don't install the bot (or anything for that matter) in the system32 folder, the bot won't work properly
+
+
 #### Step 3: Enter Repository Directory
 - Navigate to the bot directory:
   ```bash
