@@ -34,4 +34,4 @@ Error while connecting to the ADB device: Make sure to have ADB enabled on your 
 
 
 ### Error E007
-Error while running a command on the device using ADB: if the error concerns a device not being found, see E007 above. Else, please create an issue.
+Error while running a command on the device using ADB: if the error concerns a device not being found, see E006 above. Else, please create an issue.
