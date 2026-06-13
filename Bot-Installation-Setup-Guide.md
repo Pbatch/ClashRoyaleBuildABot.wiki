@@ -27,29 +27,33 @@
 #### Step 4: Create a Virtual Environment
 - Set up a Python virtual environment to manage dependencies:
   ```bash
-  python -m venv crbab-venv
+  uv venv --python 3.12
   ```
 
 #### Step 5: Activate the Virtual Environment
 - Activate the environment to isolate your project:
-  - **PowerShell (Windows):**
+  - **Windows (Powershell):**
     ```powershell
-    crbab-venv\Scripts\Activate.ps1
+    .venv\Scripts\Activate.ps1
     ```
-  - **CMD (Windows):**
+  - **Windows (Command Prompt):**
     ```cmd
-    crbab-venv\Scripts\Activate.bat
+    .venv\Scripts\Activate.bat
     ```
-  - This activation will modify your shell prompt to include `(crbab-venv)`.
+  - **macOS / Linux:**
+    ```cmd
+    .venv/bin/activate
+    ```
 
 #### Step 6: Install Dependencies
 - Install the necessary project dependencies:
   ```bash
-  pip install .[cpu]
+  uv sync --extra cpu
   ```
-If you are confident that your GPU will work with ONNX, then you can use `.[gpu]` instead of `.[cpu]`.
-- For development purposes, install the pre-commit hooks:
+- If you are confident that your GPU will work with ONNX, then you can use `--extra gpu` instead.
+- For development purposes, install the dev dependencies and the pre-commit hooks:
   ```bash
+  uv sync --extra cpu --extra dev
   pre-commit install
   ```
 
@@ -59,8 +63,8 @@ Now, let’s verify that the bot operates correctly:
 - Ensure you're in the Clash Royale lobby.
 - Start the bot using:
   ```bash
-  python main.py
+  uv run python main.py
   ```
 
 ### Important Note
-- Always ensure your virtual environment `(crbab-venv)` is activated each time you start the bot.
+- Always ensure your virtual environment `.venv` is activated each time you start the bot.
