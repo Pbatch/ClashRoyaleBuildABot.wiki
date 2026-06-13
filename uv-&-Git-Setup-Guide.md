@@ -1,4 +1,4 @@
-## Wiki: Setup uv & Git
+## Wiki: Setup `uv` & Git
 
 ---
 
