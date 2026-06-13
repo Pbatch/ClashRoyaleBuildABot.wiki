@@ -50,7 +50,10 @@
   ```bash
   uv sync --extra cpu
   ```
-- If you are confident that your GPU will work with ONNX, then you can use `--extra gpu` instead.
+- If you are confident that your GPU will work with ONNX, instead run:
+  ```bash
+  uv sync --extra gpu
+  ```
 - For development purposes, install the dev dependencies and the pre-commit hooks:
   ```bash
   uv sync --extra cpu --extra dev
